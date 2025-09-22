@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Cart Manager</title>
+    <link rel="stylesheet" href="../static/styles.css">
+    <script src="../static/script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Smart Cart Manager</h1>
+        <div class="menu">
+            <button onclick="showAddItemForm()">Add Grocery Item</button>
+            <button onclick="showUpdateItemForm()">Update Grocery Item</button>
+            <button onclick="showDeleteItemForm()">Delete Grocery Item</button>
+            <button onclick="viewItems()">View All Grocery Items</button>
+            <button onclick="generateBill()">Exit and Generate Bill</button>
+        </div>
+        <div class="content" id="content">
+            <!-- Content will be dynamically inserted here -->
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
